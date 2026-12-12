@@ -1,4 +1,4 @@
-const config = {"salt":"kodologia-hub-9a9c87a6147c864ca6d70f9f872e2213","iterations":600000,"name":"assets/portal-ba1cfecfb572b365d9c8.bin"};
+const config = {"salt":"kodologia-hub-9a9c87a6147c864ca6d70f9f872e2213","iterations":600000,"name":"assets/portal-a71230ad9c1ef585c07b.bin"};
 // The build prepends public config (salt, iterations and payload filename).
 const form = document.querySelector("#login");
 const input = document.querySelector("#pass");

@@ -1,4 +1,4 @@
-const version="aa1bf058d55efc2cf0c0", files=["desk.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest","assets/access-abef0bbfc86d936598e6.js","assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","assets/manrope-greek-wght-normal-DYTlBpHj.woff2","assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2","assets/pdf.worker.min-CIqJB0yW.mjs","assets/portal-ba1cfecfb572b365d9c8.bin","assets/style-BS4XuXvA.css"];
+const version="159bb2983a1a41dac5c0", files=["desk.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest","assets/access-7cb9305b6b9f0bf61735.js","assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","assets/manrope-greek-wght-normal-DYTlBpHj.woff2","assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2","assets/pdf.worker.min-CIqJB0yW.mjs","assets/portal-a71230ad9c1ef585c07b.bin","assets/style-JGjnric-.css"];
 const base = self.registration.scope;
 const prefix = "kodologia:" + base + ":";
 const name = prefix + version;
